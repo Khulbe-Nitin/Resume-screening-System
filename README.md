@@ -1,6 +1,6 @@
 # Resume-screening-System
 
-A hybrid, explainable resume ranking tool. It reads PDF resumes, compares them with a job description and produces a ranked shortlist in which every score can be traced back to a specific line of the resume.
+A hybrid, explainable resume ranking tool. It reads PDF resumes, compares them with a job description and produces a ranked shortlist in which every score can be traced back to a specific line of the resume. Similar to RAG
 
 **Live demo:** https://resume-screening-system-fsjizphnzkmlmgjc86ycd6.streamlit.app/
 
